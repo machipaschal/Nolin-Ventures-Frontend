@@ -1,0 +1,70 @@
+
+    :root {
+      --background: 0 0% 100%;
+      --foreground: 240 10% 3.9%;
+
+      --primary: 0 72.2% 50.6%;
+      --primary-foreground: 0 85.7% 97.5%;
+
+      --secondary: 240 4.8% 95.9%;
+      --secondary-foreground: 240 5.9% 10%;
+
+      --muted: 240 4.8% 95.9%;
+      --muted-foreground: 240 3.8% 46.1%;
+
+      --accent: 240 4.8% 95.9%;
+      --accent-foreground: 240 5.9% 10%;
+
+      --destructive: 0 84.2% 60.2%;
+      --destructive-foreground: 0 0% 98%;
+
+      --border: 240 5.9% 90%;
+      --input: 240 5.9% 90%;
+      --ring: 0 72.2% 50.6%;
+
+      --radius: 0.75rem;
+
+      --card: 0 0% 100%;
+      --card-foreground: 240 10% 3.9%;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: hsl(var(--background));
+      color: hsl(var(--foreground));
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+  .hero-rotator-img {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 280ms ease, transform 280ms ease;
+    will-change: opacity, transform;
+  }
+
+  .hero-rotator-img.is-changing {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+
+
+    .hide-scrollbar::-webkit-scrollbar { display: none; }
+    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    img { transition: opacity 0.3s ease-in-out; }
+
+    /* Prevent layout jump when header becomes sticky on some browsers */
+    html { scroll-padding-top: 80px; }
+
+    /* Make embedded map responsive */
+    .map-embed {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border: 0;
+      display: block;
+    }
+
+    @media (max-width: 640px) {
+      .map-embed { aspect-ratio: 4 / 3; }
+    }
